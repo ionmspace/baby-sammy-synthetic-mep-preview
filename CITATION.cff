@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this dataset if you use it."
+title: "Baby Sammy MEP Benchmark Preview"
+type: dataset
+authors:
+  - name: "Evoked"
+version: 0.1.0
+license: CC-BY-4.0
+repository-code: "https://github.com/ionmspace/baby-sammy-synthetic-mep-preview"
