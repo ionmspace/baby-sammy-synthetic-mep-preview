@@ -1,0 +1,481 @@
+scene,theme,band,muscle,role,observed_points,outside_initial_crop,order_reversal_in_pair,top_x,top_y,bottom_x,bottom_y,reference_height_px
+preview-01,separated,left-1,Left Abductor Digiti Minimi,baseline,491,0,0,62,84,286,124,40
+preview-01,separated,left-1,Left Abductor Digiti Minimi,current,491,0,0,315,114,350,144,30
+preview-01,separated,left-2,Left Adductor Longus,baseline,491,0,0,51,223,287,254,31
+preview-01,separated,left-2,Left Adductor Longus,current,491,0,0,264,250,309,279,29
+preview-01,separated,left-3,Left Vastus Lateralis,baseline,491,0,0,40,355,276,387,32
+preview-01,separated,left-3,Left Vastus Lateralis,current,491,0,0,213,379,254,413,34
+preview-01,separated,left-4,Left Tibialis Anterior,baseline,491,0,0,73,496,263,535,39
+preview-01,separated,left-4,Left Tibialis Anterior,current,491,0,0,235,521,304,550,29
+preview-01,separated,left-5,Left Gastrocnemius,baseline,491,0,1,40,625,233,654,29
+preview-01,separated,left-5,Left Gastrocnemius,current,491,0,1,227,646,241,692,46
+preview-01,separated,left-6,Left Abductor Hallucis,baseline,491,0,1,62,761,237,796,35
+preview-01,separated,left-6,Left Abductor Hallucis,current,491,0,1,73,792,246,821,29
+preview-01,separated,right-1,Right Abductor Digiti Minimi,baseline,491,0,0,575,84,825,118,34
+preview-01,separated,right-1,Right Abductor Digiti Minimi,current,491,0,0,749,115,760,145,30
+preview-01,separated,right-2,Right Adductor Longus,baseline,491,0,0,824,222,785,261,39
+preview-01,separated,right-2,Right Adductor Longus,current,491,0,0,820,242,834,283,41
+preview-01,separated,right-3,Right Vastus Lateralis,baseline,491,0,0,608,355,797,387,32
+preview-01,separated,right-3,Right Vastus Lateralis,current,491,0,0,778,381,819,410,29
+preview-01,separated,right-4,Right Tibialis Anterior,baseline,491,0,0,619,489,734,531,42
+preview-01,separated,right-4,Right Tibialis Anterior,current,491,0,0,826,509,861,555,46
+preview-01,separated,right-5,Right Gastrocnemius,baseline,491,0,1,798,619,785,659,40
+preview-01,separated,right-5,Right Gastrocnemius,current,491,0,1,789,653,824,683,30
+preview-01,separated,right-6,Right Abductor Hallucis,baseline,491,0,0,619,759,863,792,33
+preview-01,separated,right-6,Right Abductor Hallucis,current,491,0,0,829,787,842,816,29
+preview-02,separated,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,62,81,306,122,41
+preview-02,separated,left-1,Left Abductor Digiti Minimi,current,491,0,1,254,98,266,141,43
+preview-02,separated,left-2,Left Adductor Longus,baseline,491,0,0,73,218,214,264,46
+preview-02,separated,left-2,Left Adductor Longus,current,491,0,0,329,247,365,277,30
+preview-02,separated,left-3,Left Vastus Lateralis,baseline,491,0,0,73,350,297,385,35
+preview-02,separated,left-3,Left Vastus Lateralis,current,491,0,0,213,378,244,408,30
+preview-02,separated,left-4,Left Tibialis Anterior,baseline,491,0,0,51,491,294,522,31
+preview-02,separated,left-4,Left Tibialis Anterior,current,491,0,0,62,520,280,548,28
+preview-02,separated,left-5,Left Gastrocnemius,baseline,491,0,0,62,628,227,662,34
+preview-02,separated,left-5,Left Gastrocnemius,current,491,0,0,244,649,280,689,40
+preview-02,separated,left-6,Left Abductor Hallucis,baseline,491,0,0,73,762,323,808,46
+preview-02,separated,left-6,Left Abductor Hallucis,current,491,0,0,291,788,326,819,31
+preview-02,separated,right-1,Right Abductor Digiti Minimi,baseline,491,0,0,597,79,804,114,35
+preview-02,separated,right-1,Right Abductor Digiti Minimi,current,491,0,0,794,108,831,140,32
+preview-02,separated,right-2,Right Adductor Longus,baseline,491,0,0,597,220,784,249,29
+preview-02,separated,right-2,Right Adductor Longus,current,491,0,0,586,247,874,271,24
+preview-02,separated,right-3,Right Vastus Lateralis,baseline,491,0,1,619,353,800,387,34
+preview-02,separated,right-3,Right Vastus Lateralis,current,491,0,1,798,377,780,424,47
+preview-02,separated,right-4,Right Tibialis Anterior,baseline,491,0,0,575,495,805,525,30
+preview-02,separated,right-4,Right Tibialis Anterior,current,491,0,0,788,512,849,552,40
+preview-02,separated,right-5,Right Gastrocnemius,baseline,491,0,1,597,632,849,676,44
+preview-02,separated,right-5,Right Gastrocnemius,current,491,0,1,803,653,819,683,30
+preview-02,separated,right-6,Right Abductor Hallucis,baseline,491,0,0,575,767,815,801,34
+preview-02,separated,right-6,Right Abductor Hallucis,current,491,0,0,857,794,890,828,34
+preview-03,separated,left-1,Left Abductor Digiti Minimi,baseline,491,0,0,84,86,277,121,35
+preview-03,separated,left-1,Left Abductor Digiti Minimi,current,491,0,0,84,116,254,145,29
+preview-03,separated,left-2,Left Adductor Longus,baseline,491,0,1,51,222,284,257,35
+preview-03,separated,left-2,Left Adductor Longus,current,491,0,1,279,245,294,289,44
+preview-03,separated,left-3,Left Vastus Lateralis,baseline,491,0,0,40,358,208,401,43
+preview-03,separated,left-3,Left Vastus Lateralis,current,491,0,0,40,390,286,416,26
+preview-03,separated,left-4,Left Tibialis Anterior,baseline,491,0,0,323,489,312,537,48
+preview-03,separated,left-4,Left Tibialis Anterior,current,491,0,0,251,517,290,553,36
+preview-03,separated,left-5,Left Gastrocnemius,baseline,491,0,1,51,631,265,675,44
+preview-03,separated,left-5,Left Gastrocnemius,current,491,0,1,259,657,270,692,35
+preview-03,separated,left-6,Left Abductor Hallucis,baseline,491,0,1,276,758,265,804,46
+preview-03,separated,left-6,Left Abductor Hallucis,current,491,0,1,243,788,254,827,39
+preview-03,separated,right-1,Right Abductor Digiti Minimi,baseline,491,0,0,619,83,758,125,42
+preview-03,separated,right-1,Right Abductor Digiti Minimi,current,491,0,0,843,103,893,142,39
+preview-03,separated,right-2,Right Adductor Longus,baseline,491,0,1,804,218,778,253,35
+preview-03,separated,right-2,Right Adductor Longus,current,491,0,1,768,237,797,281,44
+preview-03,separated,right-3,Right Vastus Lateralis,baseline,491,0,0,597,352,811,399,47
+preview-03,separated,right-3,Right Vastus Lateralis,current,491,0,0,748,380,779,407,27
+preview-03,separated,right-4,Right Tibialis Anterior,baseline,491,0,1,608,489,819,524,35
+preview-03,separated,right-4,Right Tibialis Anterior,current,491,0,1,810,504,870,547,43
+preview-03,separated,right-5,Right Gastrocnemius,baseline,491,0,0,845,627,834,674,47
+preview-03,separated,right-5,Right Gastrocnemius,current,491,0,0,597,662,846,693,31
+preview-03,separated,right-6,Right Abductor Hallucis,baseline,491,0,0,597,763,834,803,40
+preview-03,separated,right-6,Right Abductor Hallucis,current,491,0,0,787,787,813,821,34
+preview-04,separated,left-1,Left Abductor Digiti Minimi,baseline,491,0,0,73,88,250,122,34
+preview-04,separated,left-1,Left Abductor Digiti Minimi,current,491,0,0,40,112,312,141,29
+preview-04,separated,left-2,Left Adductor Longus,baseline,491,0,0,62,215,276,251,36
+preview-04,separated,left-2,Left Adductor Longus,current,491,0,0,225,243,238,275,32
+preview-04,separated,left-3,Left Vastus Lateralis,baseline,491,0,0,261,350,247,400,50
+preview-04,separated,left-3,Left Vastus Lateralis,current,491,0,0,73,386,347,406,20
+preview-04,separated,left-4,Left Tibialis Anterior,baseline,491,0,0,73,491,265,522,31
+preview-04,separated,left-4,Left Tibialis Anterior,current,491,0,0,51,518,271,549,31
+preview-04,separated,left-5,Left Gastrocnemius,baseline,491,0,0,62,630,204,670,40
+preview-04,separated,left-5,Left Gastrocnemius,current,491,0,0,270,659,341,690,31
+preview-04,separated,left-6,Left Abductor Hallucis,baseline,491,0,0,62,761,215,797,36
+preview-04,separated,left-6,Left Abductor Hallucis,current,491,0,0,234,783,247,828,45
+preview-04,separated,right-1,Right Abductor Digiti Minimi,baseline,491,0,0,856,84,811,125,41
+preview-04,separated,right-1,Right Abductor Digiti Minimi,current,491,0,0,575,113,878,134,21
+preview-04,separated,right-2,Right Adductor Longus,baseline,491,0,0,619,214,809,253,39
+preview-04,separated,right-2,Right Adductor Longus,current,491,0,0,586,245,781,272,27
+preview-04,separated,right-3,Right Vastus Lateralis,baseline,491,0,1,608,359,791,406,47
+preview-04,separated,right-3,Right Vastus Lateralis,current,491,0,1,785,388,797,415,27
+preview-04,separated,right-4,Right Tibialis Anterior,baseline,491,0,1,597,492,785,528,36
+preview-04,separated,right-4,Right Tibialis Anterior,current,491,0,1,619,524,799,543,19
+preview-04,separated,right-5,Right Gastrocnemius,baseline,491,0,1,849,627,807,670,43
+preview-04,separated,right-5,Right Gastrocnemius,current,491,0,1,586,658,854,686,28
+preview-04,separated,right-6,Right Abductor Hallucis,baseline,491,0,0,830,757,817,804,47
+preview-04,separated,right-6,Right Abductor Hallucis,current,491,0,0,753,778,765,815,37
+preview-05,separated,left-1,Left Abductor Digiti Minimi,baseline,491,0,0,287,78,275,121,43
+preview-05,separated,left-1,Left Abductor Digiti Minimi,current,491,0,0,263,107,281,134,27
+preview-05,separated,left-2,Left Adductor Longus,baseline,491,0,1,51,218,264,253,35
+preview-05,separated,left-2,Left Adductor Longus,current,491,0,1,263,234,276,279,45
+preview-05,separated,left-3,Left Vastus Lateralis,baseline,491,0,1,40,356,301,385,29
+preview-05,separated,left-3,Left Vastus Lateralis,current,491,0,1,289,371,323,411,40
+preview-05,separated,left-4,Left Tibialis Anterior,baseline,491,0,0,62,491,229,522,31
+preview-05,separated,left-4,Left Tibialis Anterior,current,491,0,0,267,507,281,554,47
+preview-05,separated,left-5,Left Gastrocnemius,baseline,491,0,0,40,626,342,660,34
+preview-05,separated,left-5,Left Gastrocnemius,current,491,0,0,225,655,240,683,28
+preview-05,separated,left-6,Left Abductor Hallucis,baseline,491,0,0,62,765,236,799,34
+preview-05,separated,left-6,Left Abductor Hallucis,current,491,0,0,283,795,316,835,40
+preview-05,separated,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,619,87,823,124,37
+preview-05,separated,right-1,Right Abductor Digiti Minimi,current,491,0,1,843,106,881,136,30
+preview-05,separated,right-2,Right Adductor Longus,baseline,491,0,1,575,224,791,265,41
+preview-05,separated,right-2,Right Adductor Longus,current,491,0,1,836,248,852,286,38
+preview-05,separated,right-3,Right Vastus Lateralis,baseline,491,0,0,820,350,807,401,51
+preview-05,separated,right-3,Right Vastus Lateralis,current,491,0,0,754,389,797,415,26
+preview-05,separated,right-4,Right Tibialis Anterior,baseline,491,0,0,597,492,791,523,31
+preview-05,separated,right-4,Right Tibialis Anterior,current,491,0,0,836,517,851,565,48
+preview-05,separated,right-5,Right Gastrocnemius,baseline,491,0,1,575,624,832,655,31
+preview-05,separated,right-5,Right Gastrocnemius,current,491,0,1,823,642,836,679,37
+preview-05,separated,right-6,Right Abductor Hallucis,baseline,491,0,0,619,761,837,793,32
+preview-05,separated,right-6,Right Abductor Hallucis,current,491,0,0,759,790,796,816,26
+preview-06,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,313,89,266,131,42
+preview-06,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,current,491,0,1,269,92,285,133,41
+preview-06,polyphasic_overlap,left-2,Left Adductor Longus,baseline,491,0,1,40,222,221,271,49
+preview-06,polyphasic_overlap,left-2,Left Adductor Longus,current,491,0,1,299,232,314,275,43
+preview-06,polyphasic_overlap,left-3,Left Vastus Lateralis,baseline,491,0,1,277,355,266,416,61
+preview-06,polyphasic_overlap,left-3,Left Vastus Lateralis,current,491,0,1,278,372,309,408,36
+preview-06,polyphasic_overlap,left-4,Left Tibialis Anterior,baseline,491,0,1,274,502,230,548,46
+preview-06,polyphasic_overlap,left-4,Left Tibialis Anterior,current,491,0,1,323,504,363,554,50
+preview-06,polyphasic_overlap,left-5,Left Gastrocnemius,baseline,491,0,1,282,626,248,685,59
+preview-06,polyphasic_overlap,left-5,Left Gastrocnemius,current,491,0,1,306,623,342,687,64
+preview-06,polyphasic_overlap,left-6,Left Abductor Hallucis,baseline,491,0,1,252,762,240,826,64
+preview-06,polyphasic_overlap,left-6,Left Abductor Hallucis,current,491,0,1,314,782,334,825,43
+preview-06,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,787,83,776,145,62
+preview-06,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,current,491,0,1,793,86,804,143,57
+preview-06,polyphasic_overlap,right-2,Right Adductor Longus,baseline,491,0,1,597,228,742,280,52
+preview-06,polyphasic_overlap,right-2,Right Adductor Longus,current,491,0,1,826,231,838,279,48
+preview-06,polyphasic_overlap,right-3,Right Vastus Lateralis,baseline,491,0,1,765,357,749,410,53
+preview-06,polyphasic_overlap,right-3,Right Vastus Lateralis,current,491,0,1,808,355,820,400,45
+preview-06,polyphasic_overlap,right-4,Right Tibialis Anterior,baseline,491,0,1,813,475,801,556,81
+preview-06,polyphasic_overlap,right-4,Right Tibialis Anterior,current,491,0,1,817,501,831,552,51
+preview-06,polyphasic_overlap,right-5,Right Gastrocnemius,baseline,491,0,1,869,618,853,673,55
+preview-06,polyphasic_overlap,right-5,Right Gastrocnemius,current,491,0,1,801,641,815,701,60
+preview-06,polyphasic_overlap,right-6,Right Abductor Hallucis,baseline,491,0,1,850,763,806,826,63
+preview-06,polyphasic_overlap,right-6,Right Abductor Hallucis,current,491,0,1,816,775,852,826,51
+preview-07,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,248,65,237,138,73
+preview-07,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,current,491,0,1,297,69,307,139,70
+preview-07,polyphasic_overlap,left-2,Left Adductor Longus,baseline,491,0,1,51,220,303,273,53
+preview-07,polyphasic_overlap,left-2,Left Adductor Longus,current,491,0,1,302,216,318,268,52
+preview-07,polyphasic_overlap,left-3,Left Vastus Lateralis,baseline,491,0,1,349,356,322,402,46
+preview-07,polyphasic_overlap,left-3,Left Vastus Lateralis,current,491,0,1,256,367,288,407,40
+preview-07,polyphasic_overlap,left-4,Left Tibialis Anterior,baseline,491,0,1,62,497,287,562,65
+preview-07,polyphasic_overlap,left-4,Left Tibialis Anterior,current,491,0,1,280,487,295,550,63
+preview-07,polyphasic_overlap,left-5,Left Gastrocnemius,baseline,491,0,1,73,631,281,676,45
+preview-07,polyphasic_overlap,left-5,Left Gastrocnemius,current,491,0,1,336,629,353,695,66
+preview-07,polyphasic_overlap,left-6,Left Abductor Hallucis,baseline,491,0,1,337,757,322,816,59
+preview-07,polyphasic_overlap,left-6,Left Abductor Hallucis,current,491,0,1,218,771,230,834,63
+preview-07,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,843,81,829,136,55
+preview-07,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,current,491,0,1,755,98,794,139,41
+preview-07,polyphasic_overlap,right-2,Right Adductor Longus,baseline,491,0,1,867,220,853,274,54
+preview-07,polyphasic_overlap,right-2,Right Adductor Longus,current,491,0,1,880,229,905,275,46
+preview-07,polyphasic_overlap,right-3,Right Vastus Lateralis,baseline,491,0,1,886,350,873,397,47
+preview-07,polyphasic_overlap,right-3,Right Vastus Lateralis,current,491,0,1,834,353,895,406,53
+preview-07,polyphasic_overlap,right-4,Right Tibialis Anterior,baseline,491,0,1,619,501,777,535,34
+preview-07,polyphasic_overlap,right-4,Right Tibialis Anterior,current,491,0,1,822,498,869,556,58
+preview-07,polyphasic_overlap,right-5,Right Gastrocnemius,baseline,491,0,1,780,631,767,681,50
+preview-07,polyphasic_overlap,right-5,Right Gastrocnemius,current,491,0,1,771,642,813,685,43
+preview-07,polyphasic_overlap,right-6,Right Abductor Hallucis,baseline,491,0,1,857,758,847,818,60
+preview-07,polyphasic_overlap,right-6,Right Abductor Hallucis,current,491,0,1,793,777,812,823,46
+preview-08,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,274,77,240,147,70
+preview-08,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,current,491,0,1,331,98,355,144,46
+preview-08,polyphasic_overlap,left-2,Left Adductor Longus,baseline,491,0,1,253,224,238,283,59
+preview-08,polyphasic_overlap,left-2,Left Adductor Longus,current,491,0,1,230,229,270,287,58
+preview-08,polyphasic_overlap,left-3,Left Vastus Lateralis,baseline,491,0,1,349,349,314,424,75
+preview-08,polyphasic_overlap,left-3,Left Vastus Lateralis,current,491,0,1,339,346,369,400,54
+preview-08,polyphasic_overlap,left-4,Left Tibialis Anterior,baseline,491,0,1,334,495,300,559,64
+preview-08,polyphasic_overlap,left-4,Left Tibialis Anterior,current,491,0,1,265,491,277,552,61
+preview-08,polyphasic_overlap,left-5,Left Gastrocnemius,baseline,491,0,1,40,633,314,675,42
+preview-08,polyphasic_overlap,left-5,Left Gastrocnemius,current,491,0,1,217,647,230,690,43
+preview-08,polyphasic_overlap,left-6,Left Abductor Hallucis,baseline,491,0,1,252,755,238,821,66
+preview-08,polyphasic_overlap,left-6,Left Abductor Hallucis,current,491,0,1,225,767,247,844,77
+preview-08,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,597,92,790,158,66
+preview-08,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,current,491,0,1,739,88,769,150,62
+preview-08,polyphasic_overlap,right-2,Right Adductor Longus,baseline,491,0,1,772,223,759,292,69
+preview-08,polyphasic_overlap,right-2,Right Adductor Longus,current,491,0,1,777,233,789,281,48
+preview-08,polyphasic_overlap,right-3,Right Vastus Lateralis,baseline,491,0,1,806,359,795,410,51
+preview-08,polyphasic_overlap,right-3,Right Vastus Lateralis,current,491,0,1,787,365,802,411,46
+preview-08,polyphasic_overlap,right-4,Right Tibialis Anterior,baseline,491,0,1,828,487,813,556,69
+preview-08,polyphasic_overlap,right-4,Right Tibialis Anterior,current,491,0,1,854,477,866,542,65
+preview-08,polyphasic_overlap,right-5,Right Gastrocnemius,baseline,491,0,1,608,633,768,700,67
+preview-08,polyphasic_overlap,right-5,Right Gastrocnemius,current,491,0,1,823,625,858,675,50
+preview-08,polyphasic_overlap,right-6,Right Abductor Hallucis,baseline,491,0,1,845,764,805,818,54
+preview-08,polyphasic_overlap,right-6,Right Abductor Hallucis,current,491,0,1,868,763,906,820,57
+preview-09,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,255,81,241,137,56
+preview-09,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,current,491,0,1,206,90,245,147,57
+preview-09,polyphasic_overlap,left-2,Left Adductor Longus,baseline,491,0,1,62,223,328,270,47
+preview-09,polyphasic_overlap,left-2,Left Adductor Longus,current,491,0,1,272,226,284,285,59
+preview-09,polyphasic_overlap,left-3,Left Vastus Lateralis,baseline,491,0,1,356,353,307,419,66
+preview-09,polyphasic_overlap,left-3,Left Vastus Lateralis,current,491,0,1,280,363,321,433,70
+preview-09,polyphasic_overlap,left-4,Left Tibialis Anterior,baseline,491,0,1,250,484,220,541,57
+preview-09,polyphasic_overlap,left-4,Left Tibialis Anterior,current,491,0,1,301,497,373,547,50
+preview-09,polyphasic_overlap,left-5,Left Gastrocnemius,baseline,491,0,1,62,637,312,692,55
+preview-09,polyphasic_overlap,left-5,Left Gastrocnemius,current,491,0,1,292,624,332,694,70
+preview-09,polyphasic_overlap,left-6,Left Abductor Hallucis,baseline,491,0,1,296,770,255,818,48
+preview-09,polyphasic_overlap,left-6,Left Abductor Hallucis,current,491,0,1,230,765,270,852,87
+preview-09,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,765,94,750,146,52
+preview-09,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,current,491,0,1,781,98,812,140,42
+preview-09,polyphasic_overlap,right-2,Right Adductor Longus,baseline,491,0,1,586,226,770,284,58
+preview-09,polyphasic_overlap,right-2,Right Adductor Longus,current,491,0,1,849,214,863,282,68
+preview-09,polyphasic_overlap,right-3,Right Vastus Lateralis,baseline,491,0,1,597,362,777,413,51
+preview-09,polyphasic_overlap,right-3,Right Vastus Lateralis,current,491,0,1,838,360,853,429,69
+preview-09,polyphasic_overlap,right-4,Right Tibialis Anterior,baseline,491,0,1,586,500,779,552,52
+preview-09,polyphasic_overlap,right-4,Right Tibialis Anterior,current,491,0,1,768,495,782,549,54
+preview-09,polyphasic_overlap,right-5,Right Gastrocnemius,baseline,491,0,1,862,623,847,682,59
+preview-09,polyphasic_overlap,right-5,Right Gastrocnemius,current,491,0,1,830,627,842,695,68
+preview-09,polyphasic_overlap,right-6,Right Abductor Hallucis,baseline,491,0,1,876,766,837,809,43
+preview-09,polyphasic_overlap,right-6,Right Abductor Hallucis,current,491,0,1,812,771,829,824,53
+preview-10,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,305,69,294,158,89
+preview-10,polyphasic_overlap,left-1,Left Abductor Digiti Minimi,current,491,0,1,282,86,299,143,57
+preview-10,polyphasic_overlap,left-2,Left Adductor Longus,baseline,491,0,1,51,230,264,288,58
+preview-10,polyphasic_overlap,left-2,Left Adductor Longus,current,491,0,1,252,209,291,290,81
+preview-10,polyphasic_overlap,left-3,Left Vastus Lateralis,baseline,491,0,1,51,360,209,398,38
+preview-10,polyphasic_overlap,left-3,Left Vastus Lateralis,current,491,0,1,210,361,243,410,49
+preview-10,polyphasic_overlap,left-4,Left Tibialis Anterior,baseline,491,0,1,302,494,288,558,64
+preview-10,polyphasic_overlap,left-4,Left Tibialis Anterior,current,491,0,1,323,511,368,546,35
+preview-10,polyphasic_overlap,left-5,Left Gastrocnemius,baseline,491,0,1,363,621,323,686,65
+preview-10,polyphasic_overlap,left-5,Left Gastrocnemius,current,491,0,1,236,640,254,672,32
+preview-10,polyphasic_overlap,left-6,Left Abductor Hallucis,baseline,491,0,1,84,772,227,816,44
+preview-10,polyphasic_overlap,left-6,Left Abductor Hallucis,current,491,0,1,321,780,364,822,42
+preview-10,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,597,89,787,129,40
+preview-10,polyphasic_overlap,right-1,Right Abductor Digiti Minimi,current,491,0,1,845,102,861,133,31
+preview-10,polyphasic_overlap,right-2,Right Adductor Longus,baseline,491,0,1,807,217,792,283,66
+preview-10,polyphasic_overlap,right-2,Right Adductor Longus,current,491,0,1,849,235,862,270,35
+preview-10,polyphasic_overlap,right-3,Right Vastus Lateralis,baseline,491,0,1,619,358,797,403,45
+preview-10,polyphasic_overlap,right-3,Right Vastus Lateralis,current,491,0,1,753,343,794,415,72
+preview-10,polyphasic_overlap,right-4,Right Tibialis Anterior,baseline,491,0,1,833,489,820,558,69
+preview-10,polyphasic_overlap,right-4,Right Tibialis Anterior,current,491,0,1,842,484,856,551,67
+preview-10,polyphasic_overlap,right-5,Right Gastrocnemius,baseline,491,0,1,890,627,846,682,55
+preview-10,polyphasic_overlap,right-5,Right Gastrocnemius,current,491,0,1,792,649,804,682,33
+preview-10,polyphasic_overlap,right-6,Right Abductor Hallucis,baseline,491,0,1,798,765,810,833,68
+preview-10,polyphasic_overlap,right-6,Right Abductor Hallucis,current,491,0,1,735,778,748,821,43
+preview-11,crop_boundary,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,51,85,237,128,43
+preview-11,crop_boundary,left-1,Left Abductor Digiti Minimi,current,491,0,1,239,68,257,132,64
+preview-11,crop_boundary,left-2,Left Adductor Longus,baseline,491,0,1,40,228,231,262,34
+preview-11,crop_boundary,left-2,Left Adductor Longus,current,491,0,1,243,219,289,290,71
+preview-11,crop_boundary,left-3,Left Vastus Lateralis,baseline,491,0,1,288,350,276,419,69
+preview-11,crop_boundary,left-3,Left Vastus Lateralis,current,491,0,1,300,375,344,416,41
+preview-11,crop_boundary,left-4,Left Tibialis Anterior,baseline,491,0,1,40,494,264,537,43
+preview-11,crop_boundary,left-4,Left Tibialis Anterior,current,491,0,1,240,508,275,546,38
+preview-11,crop_boundary,left-5,Left Gastrocnemius,baseline,491,0,1,241,621,231,715,94
+preview-11,crop_boundary,left-5,Left Gastrocnemius,current,491,0,1,265,606,300,722,116
+preview-11,crop_boundary,left-6,Left Abductor Hallucis,baseline,491,0,1,267,768,224,821,53
+preview-11,crop_boundary,left-6,Left Abductor Hallucis,current,491,0,1,293,775,336,824,49
+preview-11,crop_boundary,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,758,78,747,141,63
+preview-11,crop_boundary,right-1,Right Abductor Digiti Minimi,current,491,0,1,822,77,860,150,73
+preview-11,crop_boundary,right-2,Right Adductor Longus,baseline,491,0,1,862,222,847,266,44
+preview-11,crop_boundary,right-2,Right Adductor Longus,current,491,0,1,838,224,854,281,57
+preview-11,crop_boundary,right-3,Right Vastus Lateralis,baseline,491,0,1,619,365,865,415,50
+preview-11,crop_boundary,right-3,Right Vastus Lateralis,current,491,0,1,791,350,801,422,72
+preview-11,crop_boundary,right-4,Right Tibialis Anterior,baseline,491,0,1,872,495,857,565,70
+preview-11,crop_boundary,right-4,Right Tibialis Anterior,current,491,0,1,784,514,799,556,42
+preview-11,crop_boundary,right-5,Right Gastrocnemius,baseline,491,0,1,848,623,813,723,100
+preview-11,crop_boundary,right-5,Right Gastrocnemius,current,491,0,1,771,603,806,704,101
+preview-11,crop_boundary,right-6,Right Abductor Hallucis,baseline,491,0,1,788,768,751,831,63
+preview-11,crop_boundary,right-6,Right Abductor Hallucis,current,491,0,1,818,758,857,812,54
+preview-12,crop_boundary,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,84,88,232,135,47
+preview-12,crop_boundary,left-1,Left Abductor Digiti Minimi,current,491,0,1,287,94,318,141,47
+preview-12,crop_boundary,left-2,Left Adductor Longus,baseline,491,0,1,230,219,219,286,67
+preview-12,crop_boundary,left-2,Left Adductor Longus,current,491,0,1,255,234,269,296,62
+preview-12,crop_boundary,left-3,Left Vastus Lateralis,baseline,491,0,1,348,359,309,401,42
+preview-12,crop_boundary,left-3,Left Vastus Lateralis,current,491,0,1,304,365,322,416,51
+preview-12,crop_boundary,left-4,Left Tibialis Anterior,baseline,491,0,1,294,492,257,553,61
+preview-12,crop_boundary,left-4,Left Tibialis Anterior,current,491,0,1,245,496,258,543,47
+preview-12,crop_boundary,left-5,Left Gastrocnemius,baseline,491,0,1,274,596,261,715,119
+preview-12,crop_boundary,left-5,Left Gastrocnemius,current,491,0,1,229,605,283,696,91
+preview-12,crop_boundary,left-6,Left Abductor Hallucis,baseline,491,0,1,84,769,293,817,48
+preview-12,crop_boundary,left-6,Left Abductor Hallucis,current,491,0,1,236,773,248,827,54
+preview-12,crop_boundary,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,850,60,835,141,81
+preview-12,crop_boundary,right-1,Right Abductor Digiti Minimi,current,491,0,1,800,97,811,146,49
+preview-12,crop_boundary,right-2,Right Adductor Longus,baseline,491,0,1,575,226,803,285,59
+preview-12,crop_boundary,right-2,Right Adductor Longus,current,491,0,1,760,240,803,265,25
+preview-12,crop_boundary,right-3,Right Vastus Lateralis,baseline,491,0,1,774,341,758,428,87
+preview-12,crop_boundary,right-3,Right Vastus Lateralis,current,491,0,1,820,350,831,424,74
+preview-12,crop_boundary,right-4,Right Tibialis Anterior,baseline,491,0,1,848,490,807,549,59
+preview-12,crop_boundary,right-4,Right Tibialis Anterior,current,491,0,1,763,498,801,549,51
+preview-12,crop_boundary,right-5,Right Gastrocnemius,baseline,491,0,1,597,633,778,702,69
+preview-12,crop_boundary,right-5,Right Gastrocnemius,current,491,0,1,845,618,879,703,85
+preview-12,crop_boundary,right-6,Right Abductor Hallucis,baseline,491,0,1,619,774,766,812,38
+preview-12,crop_boundary,right-6,Right Abductor Hallucis,current,491,0,1,837,778,848,818,40
+preview-13,crop_boundary,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,310,75,296,140,65
+preview-13,crop_boundary,left-1,Left Abductor Digiti Minimi,current,491,0,1,253,89,263,151,62
+preview-13,crop_boundary,left-2,Left Adductor Longus,baseline,491,0,1,217,219,204,260,41
+preview-13,crop_boundary,left-2,Left Adductor Longus,current,491,0,1,84,238,379,267,29
+preview-13,crop_boundary,left-3,Left Vastus Lateralis,baseline,491,0,1,51,363,212,428,65
+preview-13,crop_boundary,left-3,Left Vastus Lateralis,current,491,0,1,243,354,258,428,74
+preview-13,crop_boundary,left-4,Left Tibialis Anterior,baseline,491,0,1,315,487,302,560,73
+preview-13,crop_boundary,left-4,Left Tibialis Anterior,current,491,0,1,279,499,292,555,56
+preview-13,crop_boundary,left-5,Left Gastrocnemius,baseline,491,1,1,245,611,235,732,121
+preview-13,crop_boundary,left-5,Left Gastrocnemius,current,491,2,1,248,599,260,732,133
+preview-13,crop_boundary,left-6,Left Abductor Hallucis,baseline,491,0,1,51,769,268,813,44
+preview-13,crop_boundary,left-6,Left Abductor Hallucis,current,491,0,1,219,755,232,837,82
+preview-13,crop_boundary,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,811,81,775,142,61
+preview-13,crop_boundary,right-1,Right Abductor Digiti Minimi,current,491,0,1,854,92,868,146,54
+preview-13,crop_boundary,right-2,Right Adductor Longus,baseline,491,0,1,803,214,764,285,71
+preview-13,crop_boundary,right-2,Right Adductor Longus,current,491,0,1,756,220,791,281,61
+preview-13,crop_boundary,right-3,Right Vastus Lateralis,baseline,491,0,1,619,360,767,398,38
+preview-13,crop_boundary,right-3,Right Vastus Lateralis,current,491,0,1,843,361,886,418,57
+preview-13,crop_boundary,right-4,Right Tibialis Anterior,baseline,491,0,1,798,497,755,536,39
+preview-13,crop_boundary,right-4,Right Tibialis Anterior,current,491,0,1,796,504,809,547,43
+preview-13,crop_boundary,right-5,Right Gastrocnemius,baseline,491,0,1,837,624,799,713,89
+preview-13,crop_boundary,right-5,Right Gastrocnemius,current,491,0,1,840,596,852,709,113
+preview-13,crop_boundary,right-6,Right Abductor Hallucis,baseline,491,0,1,608,768,788,813,45
+preview-13,crop_boundary,right-6,Right Abductor Hallucis,current,491,0,1,793,749,805,834,85
+preview-14,crop_boundary,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,73,85,227,130,45
+preview-14,crop_boundary,left-1,Left Abductor Digiti Minimi,current,491,0,1,264,92,307,141,49
+preview-14,crop_boundary,left-2,Left Adductor Longus,baseline,491,0,1,275,215,230,270,55
+preview-14,crop_boundary,left-2,Left Adductor Longus,current,491,0,1,315,225,329,277,52
+preview-14,crop_boundary,left-3,Left Vastus Lateralis,baseline,491,0,1,73,362,291,414,52
+preview-14,crop_boundary,left-3,Left Vastus Lateralis,current,491,0,1,211,351,253,423,72
+preview-14,crop_boundary,left-4,Left Tibialis Anterior,baseline,491,0,1,51,492,325,533,41
+preview-14,crop_boundary,left-4,Left Tibialis Anterior,current,491,0,1,258,494,292,553,59
+preview-14,crop_boundary,left-5,Left Gastrocnemius,baseline,491,0,1,338,615,296,695,80
+preview-14,crop_boundary,left-5,Left Gastrocnemius,current,491,0,1,264,608,279,727,119
+preview-14,crop_boundary,left-6,Left Abductor Hallucis,baseline,491,0,1,40,767,289,812,45
+preview-14,crop_boundary,left-6,Left Abductor Hallucis,current,491,0,1,264,768,280,839,71
+preview-14,crop_boundary,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,826,82,813,134,52
+preview-14,crop_boundary,right-1,Right Abductor Digiti Minimi,current,491,0,1,854,80,867,146,66
+preview-14,crop_boundary,right-2,Right Adductor Longus,baseline,491,0,1,575,221,775,271,50
+preview-14,crop_boundary,right-2,Right Adductor Longus,current,491,0,1,758,221,775,268,47
+preview-14,crop_boundary,right-3,Right Vastus Lateralis,baseline,491,0,1,842,351,826,423,72
+preview-14,crop_boundary,right-3,Right Vastus Lateralis,current,491,0,1,840,356,877,417,61
+preview-14,crop_boundary,right-4,Right Tibialis Anterior,baseline,491,0,1,804,493,791,562,69
+preview-14,crop_boundary,right-4,Right Tibialis Anterior,current,491,0,1,746,492,787,549,57
+preview-14,crop_boundary,right-5,Right Gastrocnemius,baseline,491,4,1,811,592,798,702,110
+preview-14,crop_boundary,right-5,Right Gastrocnemius,current,491,0,1,790,623,823,714,91
+preview-14,crop_boundary,right-6,Right Abductor Hallucis,baseline,491,0,1,794,759,754,831,72
+preview-14,crop_boundary,right-6,Right Abductor Hallucis,current,491,0,1,821,777,835,828,51
+preview-15,crop_boundary,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,243,92,229,142,50
+preview-15,crop_boundary,left-1,Left Abductor Digiti Minimi,current,491,0,1,231,94,242,155,61
+preview-15,crop_boundary,left-2,Left Adductor Longus,baseline,491,0,1,295,222,285,258,36
+preview-15,crop_boundary,left-2,Left Adductor Longus,current,491,0,1,250,231,263,294,63
+preview-15,crop_boundary,left-3,Left Vastus Lateralis,baseline,491,0,1,40,356,256,396,40
+preview-15,crop_boundary,left-3,Left Vastus Lateralis,current,491,0,1,319,345,362,403,58
+preview-15,crop_boundary,left-4,Left Tibialis Anterior,baseline,491,0,1,40,498,265,569,71
+preview-15,crop_boundary,left-4,Left Tibialis Anterior,current,491,0,1,337,507,351,553,46
+preview-15,crop_boundary,left-5,Left Gastrocnemius,baseline,491,3,1,289,608,275,729,121
+preview-15,crop_boundary,left-5,Left Gastrocnemius,current,491,2,1,243,592,254,701,109
+preview-15,crop_boundary,left-6,Left Abductor Hallucis,baseline,491,0,1,254,760,236,804,44
+preview-15,crop_boundary,left-6,Left Abductor Hallucis,current,491,0,1,222,754,238,824,70
+preview-15,crop_boundary,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,825,87,814,147,60
+preview-15,crop_boundary,right-1,Right Abductor Digiti Minimi,current,491,0,1,793,88,808,141,53
+preview-15,crop_boundary,right-2,Right Adductor Longus,baseline,491,0,1,608,223,861,259,36
+preview-15,crop_boundary,right-2,Right Adductor Longus,current,491,0,1,864,234,898,274,40
+preview-15,crop_boundary,right-3,Right Vastus Lateralis,baseline,491,0,1,619,362,858,414,52
+preview-15,crop_boundary,right-3,Right Vastus Lateralis,current,491,0,1,832,372,848,400,28
+preview-15,crop_boundary,right-4,Right Tibialis Anterior,baseline,491,0,1,586,498,740,539,41
+preview-15,crop_boundary,right-4,Right Tibialis Anterior,current,491,0,1,822,503,836,543,40
+preview-15,crop_boundary,right-5,Right Gastrocnemius,baseline,491,0,1,825,614,794,731,117
+preview-15,crop_boundary,right-5,Right Gastrocnemius,current,491,0,1,826,604,868,717,113
+preview-15,crop_boundary,right-6,Right Abductor Hallucis,baseline,491,0,1,845,760,807,820,60
+preview-15,crop_boundary,right-6,Right Abductor Hallucis,current,491,0,1,804,769,817,820,51
+preview-16,faint_or_missing,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,305,81,271,133,52
+preview-16,faint_or_missing,left-1,Left Abductor Digiti Minimi,current,491,0,1,277,109,287,135,26
+preview-16,faint_or_missing,left-2,Left Adductor Longus,baseline,491,0,1,314,203,304,276,73
+preview-16,faint_or_missing,left-2,Left Adductor Longus,current,491,0,1,286,234,303,270,36
+preview-16,faint_or_missing,left-3,Left Vastus Lateralis,baseline,491,0,1,352,353,333,408,55
+preview-16,faint_or_missing,left-3,Left Vastus Lateralis,current,480,0,1,248,371,264,411,40
+preview-16,faint_or_missing,left-4,Left Tibialis Anterior,baseline,491,0,1,340,495,272,564,69
+preview-16,faint_or_missing,left-4,Left Tibialis Anterior,current,480,0,1,269,495,282,558,63
+preview-16,faint_or_missing,left-5,Left Gastrocnemius,baseline,491,0,1,219,623,206,677,54
+preview-16,faint_or_missing,left-5,Left Gastrocnemius,current,480,0,1,240,618,282,692,74
+preview-16,faint_or_missing,left-6,Left Abductor Hallucis,baseline,491,0,1,260,759,247,814,55
+preview-16,faint_or_missing,left-6,Left Abductor Hallucis,current,491,0,1,233,772,275,819,47
+preview-16,faint_or_missing,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,575,93,756,134,41
+preview-16,faint_or_missing,right-1,Right Abductor Digiti Minimi,current,491,0,1,762,88,772,152,64
+preview-16,faint_or_missing,right-2,Right Adductor Longus,baseline,491,0,1,586,223,820,275,52
+preview-16,faint_or_missing,right-2,Right Adductor Longus,current,491,0,1,773,221,840,276,55
+preview-16,faint_or_missing,right-3,Right Vastus Lateralis,baseline,491,0,1,826,337,807,409,72
+preview-16,faint_or_missing,right-3,Right Vastus Lateralis,current,480,0,1,833,343,903,413,70
+preview-16,faint_or_missing,right-4,Right Tibialis Anterior,baseline,491,0,1,597,501,808,564,63
+preview-16,faint_or_missing,right-4,Right Tibialis Anterior,current,480,0,1,796,503,832,560,57
+preview-16,faint_or_missing,right-5,Right Gastrocnemius,baseline,491,0,1,814,612,802,694,82
+preview-16,faint_or_missing,right-5,Right Gastrocnemius,current,480,0,1,846,625,889,680,55
+preview-16,faint_or_missing,right-6,Right Abductor Hallucis,baseline,491,0,1,872,769,826,815,46
+preview-16,faint_or_missing,right-6,Right Abductor Hallucis,current,491,0,1,776,759,809,824,65
+preview-17,faint_or_missing,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,275,90,233,135,45
+preview-17,faint_or_missing,left-1,Left Abductor Digiti Minimi,current,491,0,1,208,92,224,160,68
+preview-17,faint_or_missing,left-2,Left Adductor Longus,baseline,491,0,1,311,222,297,268,46
+preview-17,faint_or_missing,left-2,Left Adductor Longus,current,491,0,1,282,226,294,279,53
+preview-17,faint_or_missing,left-3,Left Vastus Lateralis,baseline,491,0,1,264,339,246,413,74
+preview-17,faint_or_missing,left-3,Left Vastus Lateralis,current,480,0,1,325,357,337,431,74
+preview-17,faint_or_missing,left-4,Left Tibialis Anterior,baseline,491,0,1,319,490,262,563,73
+preview-17,faint_or_missing,left-4,Left Tibialis Anterior,current,480,0,1,230,491,242,537,46
+preview-17,faint_or_missing,left-5,Left Gastrocnemius,baseline,491,0,1,51,636,220,680,44
+preview-17,faint_or_missing,left-5,Left Gastrocnemius,current,480,0,1,242,633,255,685,52
+preview-17,faint_or_missing,left-6,Left Abductor Hallucis,baseline,491,0,1,84,766,231,803,37
+preview-17,faint_or_missing,left-6,Left Abductor Hallucis,current,491,0,1,262,764,303,819,55
+preview-17,faint_or_missing,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,835,84,822,142,58
+preview-17,faint_or_missing,right-1,Right Abductor Digiti Minimi,current,491,0,1,801,91,816,145,54
+preview-17,faint_or_missing,right-2,Right Adductor Longus,baseline,491,0,1,608,223,860,266,43
+preview-17,faint_or_missing,right-2,Right Adductor Longus,current,491,0,1,838,226,875,274,48
+preview-17,faint_or_missing,right-3,Right Vastus Lateralis,baseline,491,0,1,849,348,807,420,72
+preview-17,faint_or_missing,right-3,Right Vastus Lateralis,current,480,0,1,865,356,878,413,57
+preview-17,faint_or_missing,right-4,Right Tibialis Anterior,baseline,491,0,1,586,495,800,536,41
+preview-17,faint_or_missing,right-4,Right Tibialis Anterior,current,480,0,1,811,500,823,550,50
+preview-17,faint_or_missing,right-5,Right Gastrocnemius,baseline,491,0,1,847,619,828,687,68
+preview-17,faint_or_missing,right-5,Right Gastrocnemius,current,480,0,1,740,634,753,699,65
+preview-17,faint_or_missing,right-6,Right Abductor Hallucis,baseline,491,0,1,575,770,802,818,48
+preview-17,faint_or_missing,right-6,Right Abductor Hallucis,current,491,0,1,764,766,778,819,53
+preview-18,faint_or_missing,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,84,85,238,131,46
+preview-18,faint_or_missing,left-1,Left Abductor Digiti Minimi,current,491,0,1,271,86,286,130,44
+preview-18,faint_or_missing,left-2,Left Adductor Longus,baseline,491,0,1,325,222,274,263,41
+preview-18,faint_or_missing,left-2,Left Adductor Longus,current,491,0,1,281,233,296,289,56
+preview-18,faint_or_missing,left-3,Left Vastus Lateralis,baseline,491,0,1,40,357,273,412,55
+preview-18,faint_or_missing,left-3,Left Vastus Lateralis,current,480,0,1,241,356,253,418,62
+preview-18,faint_or_missing,left-4,Left Tibialis Anterior,baseline,491,0,1,84,503,328,573,70
+preview-18,faint_or_missing,left-4,Left Tibialis Anterior,current,480,0,1,246,510,275,552,42
+preview-18,faint_or_missing,left-5,Left Gastrocnemius,baseline,491,0,1,230,613,218,685,72
+preview-18,faint_or_missing,left-5,Left Gastrocnemius,current,480,0,1,272,617,284,693,76
+preview-18,faint_or_missing,left-6,Left Abductor Hallucis,baseline,491,0,1,236,748,222,816,68
+preview-18,faint_or_missing,left-6,Left Abductor Hallucis,current,491,0,1,262,770,278,815,45
+preview-18,faint_or_missing,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,846,86,864,138,52
+preview-18,faint_or_missing,right-1,Right Abductor Digiti Minimi,current,491,0,1,798,102,810,153,51
+preview-18,faint_or_missing,right-2,Right Adductor Longus,baseline,491,0,1,793,211,782,273,62
+preview-18,faint_or_missing,right-2,Right Adductor Longus,current,491,0,1,858,234,870,281,47
+preview-18,faint_or_missing,right-3,Right Vastus Lateralis,baseline,491,0,1,575,362,839,404,42
+preview-18,faint_or_missing,right-3,Right Vastus Lateralis,current,480,0,1,794,363,810,405,42
+preview-18,faint_or_missing,right-4,Right Tibialis Anterior,baseline,491,0,1,779,493,767,545,52
+preview-18,faint_or_missing,right-4,Right Tibialis Anterior,current,480,0,1,835,503,866,547,44
+preview-18,faint_or_missing,right-5,Right Gastrocnemius,baseline,491,0,1,838,627,826,702,75
+preview-18,faint_or_missing,right-5,Right Gastrocnemius,current,480,0,1,832,639,842,686,47
+preview-18,faint_or_missing,right-6,Right Abductor Hallucis,baseline,491,0,1,752,766,739,808,42
+preview-18,faint_or_missing,right-6,Right Abductor Hallucis,current,491,0,1,804,756,844,813,57
+preview-19,faint_or_missing,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,245,79,232,147,68
+preview-19,faint_or_missing,left-1,Left Abductor Digiti Minimi,current,491,0,1,310,94,323,143,49
+preview-19,faint_or_missing,left-2,Left Adductor Longus,baseline,491,0,1,321,213,304,293,80
+preview-19,faint_or_missing,left-2,Left Adductor Longus,current,491,0,1,275,229,316,282,53
+preview-19,faint_or_missing,left-3,Left Vastus Lateralis,baseline,491,0,1,316,355,279,410,55
+preview-19,faint_or_missing,left-3,Left Vastus Lateralis,current,480,0,1,212,373,247,411,38
+preview-19,faint_or_missing,left-4,Left Tibialis Anterior,baseline,491,0,1,62,499,298,562,63
+preview-19,faint_or_missing,left-4,Left Tibialis Anterior,current,480,0,1,308,504,342,555,51
+preview-19,faint_or_missing,left-5,Left Gastrocnemius,baseline,491,0,1,301,615,283,679,64
+preview-19,faint_or_missing,left-5,Left Gastrocnemius,current,480,0,1,281,636,294,686,50
+preview-19,faint_or_missing,left-6,Left Abductor Hallucis,baseline,491,0,1,310,757,296,809,52
+preview-19,faint_or_missing,left-6,Left Abductor Hallucis,current,491,0,1,279,749,295,837,88
+preview-19,faint_or_missing,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,843,85,830,141,56
+preview-19,faint_or_missing,right-1,Right Abductor Digiti Minimi,current,491,0,1,826,92,874,149,57
+preview-19,faint_or_missing,right-2,Right Adductor Longus,baseline,491,0,1,763,221,749,289,68
+preview-19,faint_or_missing,right-2,Right Adductor Longus,current,491,0,1,829,242,841,284,42
+preview-19,faint_or_missing,right-3,Right Vastus Lateralis,baseline,491,0,1,586,365,797,409,44
+preview-19,faint_or_missing,right-3,Right Vastus Lateralis,current,480,0,1,799,375,813,420,45
+preview-19,faint_or_missing,right-4,Right Tibialis Anterior,baseline,491,0,1,815,486,779,559,73
+preview-19,faint_or_missing,right-4,Right Tibialis Anterior,current,480,0,1,797,499,832,540,41
+preview-19,faint_or_missing,right-5,Right Gastrocnemius,baseline,491,0,1,854,622,839,675,53
+preview-19,faint_or_missing,right-5,Right Gastrocnemius,current,480,0,1,764,629,804,685,56
+preview-19,faint_or_missing,right-6,Right Abductor Hallucis,baseline,491,0,1,856,770,837,815,45
+preview-19,faint_or_missing,right-6,Right Abductor Hallucis,current,491,0,1,771,765,806,823,58
+preview-20,faint_or_missing,left-1,Left Abductor Digiti Minimi,baseline,491,0,1,62,88,267,132,44
+preview-20,faint_or_missing,left-1,Left Abductor Digiti Minimi,current,491,0,1,62,105,352,148,43
+preview-20,faint_or_missing,left-2,Left Adductor Longus,baseline,491,0,1,51,227,243,267,40
+preview-20,faint_or_missing,left-2,Left Adductor Longus,current,491,0,1,344,235,375,271,36
+preview-20,faint_or_missing,left-3,Left Vastus Lateralis,baseline,491,0,1,272,348,253,423,75
+preview-20,faint_or_missing,left-3,Left Vastus Lateralis,current,480,0,1,215,357,249,417,60
+preview-20,faint_or_missing,left-4,Left Tibialis Anterior,baseline,491,0,1,40,494,246,536,42
+preview-20,faint_or_missing,left-4,Left Tibialis Anterior,current,480,0,1,316,506,301,543,37
+preview-20,faint_or_missing,left-5,Left Gastrocnemius,baseline,491,0,1,84,634,319,684,50
+preview-20,faint_or_missing,left-5,Left Gastrocnemius,current,480,0,1,257,638,270,696,58
+preview-20,faint_or_missing,left-6,Left Abductor Hallucis,baseline,491,0,1,73,766,265,812,46
+preview-20,faint_or_missing,left-6,Left Abductor Hallucis,current,491,0,1,292,771,307,822,51
+preview-20,faint_or_missing,right-1,Right Abductor Digiti Minimi,baseline,491,0,1,575,89,804,146,57
+preview-20,faint_or_missing,right-1,Right Abductor Digiti Minimi,current,491,0,1,832,101,844,158,57
+preview-20,faint_or_missing,right-2,Right Adductor Longus,baseline,491,0,1,841,225,810,284,59
+preview-20,faint_or_missing,right-2,Right Adductor Longus,current,491,0,1,818,241,857,278,37
+preview-20,faint_or_missing,right-3,Right Vastus Lateralis,baseline,491,0,1,831,351,817,415,64
+preview-20,faint_or_missing,right-3,Right Vastus Lateralis,current,480,0,1,848,350,857,406,56
+preview-20,faint_or_missing,right-4,Right Tibialis Anterior,baseline,491,0,1,887,498,823,553,55
+preview-20,faint_or_missing,right-4,Right Tibialis Anterior,current,480,0,1,738,501,752,554,53
+preview-20,faint_or_missing,right-5,Right Gastrocnemius,baseline,491,0,1,786,630,755,683,53
+preview-20,faint_or_missing,right-5,Right Gastrocnemius,current,480,0,1,768,639,781,686,47
+preview-20,faint_or_missing,right-6,Right Abductor Hallucis,baseline,491,0,1,887,769,847,808,39
+preview-20,faint_or_missing,right-6,Right Abductor Hallucis,current,491,0,1,739,773,754,814,41
